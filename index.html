@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HIPERLAB Shop Manager - a private tool for managing HIPERLAB Etsy shop operations.">
+  <title>HIPERLAB Shop Manager</title>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --ink: #24342c;
+      --muted: #64736a;
+      --accent: #315d49;
+      --line: #e2e7e1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+    header {
+      background: #203d30;
+      color: white;
+      padding: 65px 24px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: clamp(30px, 5vw, 46px);
+      letter-spacing: -1px;
+    }
+    header p {
+      max-width: 620px;
+      margin: 15px auto 0;
+      color: #d6e4d8;
+      font-size: 17px;
+    }
+    main {
+      max-width: 960px;
+      margin: auto;
+      padding: 48px 22px;
+    }
+    section { margin-bottom: 42px; }
+    h2 { font-size: 24px; margin-bottom: 12px; }
+    p { color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .card h3 { margin-top: 0; font-size: 18px; }
+    .card p { margin-bottom: 0; }
+    .notice {
+      padding: 22px;
+      background: #edf2eb;
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media (max-width: 640px) {
+      .grid { grid-template-columns: 1fr; }
+      header { padding: 48px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HIPERLAB Shop Manager</h1>
+    <p>Private Etsy Shop Management Integration</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About the Application</h2>
+      <p>
+        HIPERLAB Shop Manager is a private, internal-use
+        application designed to support the management
+        of the HIPERLAB Etsy shop.
+      </p>
+      <p>
+        The application is intended to streamline listing
+        management, digital product administration,
+        and internal sales reporting through authorized
+        Etsy API access.
+      </p>
+    </section>
+
+    <section>
+      <h2>Planned Features</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Listing Management</h3>
+          <p>Create and update draft listings,
+          product titles, descriptions, tags, and prices.</p>
+        </div>
+        <div class="card">
+          <h3>Digital Products</h3>
+          <p>Support authorized uploads of product
+          images and digital download files.</p>
+        </div>
+        <div class="card">
+          <h3>Sales Reporting</h3>
+          <p>Retrieve permitted shop and order data
+          for internal performance reporting.</p>
+        </div>
+        <div class="card">
+          <h3>AI-Assisted Workflow</h3>
+          <p>Explore AI-assisted administrative tasks,
+          subject to Etsy API policies and permissions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Privacy and Security</h2>
+      <div class="notice">
+        <p>
+          The application is intended for authorized
+          shop management only. Access to non-public
+          Etsy data will require OAuth authorization.
+          API credentials will not be published on
+          this website. Data access and processing
+          must comply with applicable Etsy policies.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Application Status</h2>
+      <p>
+        This application is currently in development.
+        Features described above are planned and
+        are not yet available as a public service.
+      </p>
+    </section>
+
+    <section>
+      <h2>Independent Application</h2>
+      <p>
+        HIPERLAB Shop Manager is independently developed
+        and is not affiliated with, endorsed by,
+        or operated by Etsy, Inc.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 HIPERLAB. All rights reserved.
+    <div>Private shop management application.</div>
+  </footer>
+</body>
+</html>
